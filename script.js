@@ -133,7 +133,7 @@ const modal = document.querySelector("#line-dialog");
 document.querySelectorAll("[data-line]").forEach((btn) =>
   btn.addEventListener("click", () => {
     if (LINE_URL) {
-      location.assign(LINE_URL);
+      window.open(LINE_URL, "_blank", "noopener,noreferrer");
     } else if (typeof modal.showModal === "function") {
       modal.showModal();
     } else {
