@@ -24,7 +24,7 @@ body:before {
   z-index: 0;
   background:
     linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 1)),
-    url("assets/casino.webp") center/cover no-repeat;
+    url("assets/bg.webp") center/cover no-repeat;
   pointer-events: none;
 }
 main {
